@@ -1,11 +1,11 @@
 
 export const profile = {
   name: "Davide Giovagnoli",
-  role: "PhD in Mathematics",
-  bio: "Hi, I'm currently a Phd student at the University of Bologna.\nMy PhD Thesis defence is scheduled November 16th.\nYou can reach me at d.giovagnoli@unibo.it",
-  email: "d.giovagnoli@unibo.it",
+  role: "Postdoc at KTH",
+  bio: "Hi, I'm currently a postdoc researcher at KTH Royal Institute of Technology\n in the group of Henrik Shahgholian\nI obtained my PhD at the University of Bologna in 2026 and my advisor was Fausto Ferrari \nYou can reach me at davidegiovagnoli99@gmail.com",
+  email: "davidegiovagnoli99@gmail.com",
   affiliation:
-    "Department of Mathematics, University of Bologna,\n Piazza di Porta San Donato 5, Bologna, Italy",
+    "Department of Mathematics, KTH Royal Institute of Technology, SE-10044 Stockholm, Sweden",
   photo: "/profile-photo.jpg",
   cv: "/davide-giovagnoli-cv.pdf",
   links: [
